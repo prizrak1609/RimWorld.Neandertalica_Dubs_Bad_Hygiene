@@ -82,11 +82,6 @@
 		<castEdgeShadows>false</castEdgeShadows>
 		<pathCost>60</pathCost>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
-		<stuffCategories>
-			<li>Metallic</li>
-			<li>Woody</li>
-			<li>Stony</li>
-		</stuffCategories>
 		<costStuffCount>0</costStuffCount>
 		<placeWorkers>
 			<li>DubsBadHygiene.PlaceWorker_WaterGrid</li>

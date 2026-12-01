@@ -2,7 +2,10 @@
 
 <LanguageData>
 
-	<N_WaterPit.label>water pit</N_DirtWall.label>
-	<N_WaterPit.description>Pit full of water.</N_DirtWall.description>
+	<N_WaterPit.label>water pit</N_WaterPit.label>
+	<N_WaterPit.description>Pit full of water with interior decoration.</N_WaterPit.description>
+	
+	<N_FreeWaterPit.label>water pit</N_FreeWaterPit.label>
+	<N_FreeWaterPit.description>Pit of water without any interior decoration, it's going to be contaminated soon.</N_FreeWaterPit.description>
 
 </LanguageData>

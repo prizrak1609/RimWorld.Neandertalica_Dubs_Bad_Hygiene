@@ -2,7 +2,10 @@
 
 <LanguageData>
 
-	<N_WaterPit.label>яма з водою</N_DirtWall.label>
-	<N_WaterPit.description>Яма по краї наповнена майже чистою водою.</N_DirtWall.description>
+	<N_WaterPit.label>яма з водою</N_WaterPit.label>
+	<N_WaterPit.description>Яма по краї наповнена майже чистою водою з внутрішніми стінками.</N_WaterPit.description>
+	
+	<N_FreeWaterPit.label>яма с водою</N_FreeWaterPit.label>
+	<N_FreeWaterPit.description>Яма по краї наповнена майже чистою водою без внутрішніх стінок. Поступово забруднюється.</N_FreeWaterPit.description>
 
 </LanguageData>
